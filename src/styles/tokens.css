@@ -1,0 +1,99 @@
+/* ==========================================================================
+   ZARVETH Design System Tokens
+   Dark-premium creative gaming aesthetic with restrained violet accents
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-void: #050508;
+  --bg-primary: #07070b;
+  --bg-secondary: #0c0c13;
+  --bg-elevated: #12121c;
+  --bg-surface: rgba(18, 18, 28, 0.72);
+  --bg-surface-solid: #141420;
+
+  /* Text Hierarchy */
+  --text-primary: #f5f5f9;
+  --text-secondary: #b4b4c7;
+  --text-muted: #78788f;
+  --text-dim: #525266;
+
+  /* Restrained Purple / Violet Signature Accents */
+  --accent-deep: #4c1d95;
+  --accent-primary: #7c3aed;
+  --accent-bright: #9f67ff;
+  --accent-highlight: #c4b5fd;
+  --accent-soft: rgba(124, 58, 237, 0.14);
+  --accent-soft-hover: rgba(124, 58, 237, 0.24);
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.15);
+  --border-accent: rgba(159, 103, 255, 0.42);
+  --grid-line: rgba(255, 255, 255, 0.032);
+
+  /* Gradients */
+  --gradient-ambient: radial-gradient(
+    ellipse 70% 50% at 50% 0%,
+    rgba(124, 58, 237, 0.14),
+    transparent 70%
+  );
+  --gradient-card: linear-gradient(
+    145deg,
+    rgba(24, 24, 36, 0.75) 0%,
+    rgba(10, 10, 16, 0.9) 100%
+  );
+  --gradient-accent: linear-gradient(135deg, #7c3aed 0%, #9f67ff 100%);
+
+  /* Selective Glows & Shadows */
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --glow-subtle: 0 0 24px rgba(124, 58, 237, 0.22);
+  --glow-focus: 0 0 0 3px rgba(159, 103, 255, 0.45);
+
+  /* Typography Families */
+  --font-display: 'Chakra Petch', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.72rem, 0.7rem + 0.15vw, 0.8rem);
+  --text-sm: clamp(0.84rem, 0.8rem + 0.2vw, 0.94rem);
+  --text-base: clamp(0.98rem, 0.94rem + 0.22vw, 1.08rem);
+  --text-lg: clamp(1.12rem, 1.05rem + 0.35vw, 1.32rem);
+  --text-xl: clamp(1.35rem, 1.2rem + 0.7vw, 1.75rem);
+  --text-2xl: clamp(1.85rem, 1.45rem + 1.8vw, 2.85rem);
+  --text-3xl: clamp(2.4rem, 1.8rem + 2.9vw, 4.25rem);
+  --text-hero: clamp(2.65rem, 1.9rem + 3.8vw, 5.25rem);
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-wide: 1380px;
+  --nav-height: 76px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --gutter-x: clamp(1.25rem, 4vw, 3rem);
+
+  /* Radii & Chamfers */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --chamfer-sm: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  --chamfer-md: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+  --chamfer-lg: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-mech: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Layering / Z-index */
+  --z-bg: 0;
+  --z-3d: 1;
+  --z-content: 10;
+  --z-header: 100;
+  --z-drawer: 150;
+  --z-intro: 200;
+  --z-cursor: 300;
+}

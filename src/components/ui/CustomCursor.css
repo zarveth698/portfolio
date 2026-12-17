@@ -1,0 +1,81 @@
+.custom-cursor {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-cursor);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.custom-cursor.is-visible {
+  opacity: 1;
+}
+
+.custom-cursor__dot {
+  position: fixed;
+  top: -4px;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-highlight);
+  box-shadow: 0 0 12px rgba(159, 103, 255, 0.85);
+  will-change: transform;
+  transition: opacity 150ms ease;
+}
+
+.custom-cursor__ring {
+  position: fixed;
+  top: -17px;
+  left: -17px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(196, 181, 253, 0.52);
+  background: rgba(124, 58, 237, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  transition:
+    width 220ms var(--ease-mech),
+    height 220ms var(--ease-mech),
+    top 220ms var(--ease-mech),
+    left 220ms var(--ease-mech),
+    border-radius 220ms var(--ease-mech),
+    background-color 220ms ease,
+    border-color 220ms ease;
+}
+
+.custom-cursor--interactive .custom-cursor__ring {
+  top: -24px;
+  left: -24px;
+  width: 48px;
+  height: 48px;
+  border-color: var(--accent-bright);
+  background: rgba(124, 58, 237, 0.14);
+}
+
+.custom-cursor--project .custom-cursor__dot {
+  opacity: 0;
+}
+
+.custom-cursor--project .custom-cursor__ring {
+  top: -18px;
+  left: -58px;
+  width: 116px;
+  height: 36px;
+  border-radius: 4px;
+  border-color: var(--accent-bright);
+  background: rgba(14, 12, 24, 0.92);
+  box-shadow: 0 0 22px rgba(124, 58, 237, 0.45);
+}
+
+.custom-cursor__label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+  white-space: nowrap;
+}
