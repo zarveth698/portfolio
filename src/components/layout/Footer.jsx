@@ -54,7 +54,7 @@ export function Footer({ onNavigate }) {
         <span>
           © {year} {IDENTITY.fullName} — {IDENTITY.brand}
         </span>
-        <span className="site-footer__note">Built with React, Vite, GSAP &amp; Three.js</span>
+        <span className="site-footer__note">Built By ᏃᎪᎡᏙᎬᎢᎻ</span>
       </div>
     </footer>
   );
